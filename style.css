@@ -1,0 +1,65 @@
+* {
+    margin: 0;
+    font-family: Roboto, sans-serif;
+}
+
+
+
+.heading, .hero {
+    background-color: #1F2937;
+    margin: 0px;
+    padding: 0px;
+}
+
+div.heading {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 128px;
+}
+
+div.heading div {
+    font-size: 24px;
+    color: #f9faF8;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+    gap: 32px;
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+div.hero {
+    display: flex;
+    padding: 64px 128px;
+}
+
+div.hero p {
+    margin-bottom: 16px;
+}
+
+
+div.hero div, div.hero img {
+    flex: 1;
+}
+
+div.hero p:first-child {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+div.hero p:nth-child(2) {
+    color: #E5e7eb;
+    font-size: 18px;
+}
+
+button {
+    background-color: #3882f6;
+    color: #f9faf8;
+    padding: 8px 32px;
+    border-style: none;
+    border-radius:8px;
+    font-weight: 700;
+}
