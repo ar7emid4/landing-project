@@ -63,3 +63,26 @@ button {
     border-radius:8px;
     font-weight: 700;
 }
+
+div.information p:first-child {
+    text-align: center;
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 900;
+    padding: 32px 0 0
+}
+
+div.illustrations {
+    display: flex;
+    padding: 32px 172px 64px 172px;
+}
+
+div.container img {
+    border: 4px solid #3882f6;
+    border-radius: 8px;
+}
+
+div.container p {
+    text-align: center;
+    color: gray;
+}
