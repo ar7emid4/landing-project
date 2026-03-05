@@ -91,3 +91,22 @@ div.container p {
     text-align: center;
     color: gray;
 }
+
+div.quote {
+    display: flex;
+    flex-flow: column;
+    padding: 64px 256px;
+    background-color: #E5E7EB;
+}
+
+div.quote p:first-child {
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+}
+
+div.quote p:last-child {
+    font-size: 24px;
+    font-weight: 700;
+    text-align: end;
+}
