@@ -110,3 +110,29 @@ div.quote p:last-child {
     font-weight: 700;
     text-align: end;
 }
+
+div.button_section {
+    display: flex;
+    padding: 64px 128px;
+}
+
+div.button_container {
+    display: flex;
+    background-color: #3882f6;
+    color: white;
+    padding: 32px 64px;
+    border-radius: 8px;
+    justify-content: space-between;
+    flex: 1;
+}
+
+div.text_container p:first-child {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+div.button_container button {
+    border-color: white;
+    border-style: solid;
+    border-radius:8px;
+}
